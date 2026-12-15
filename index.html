@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaiZab Orders</title><meta name="robots" content="noindex"><link rel="icon" href="/pictures/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav"><div class="brand">FaiZab <span>Orders</span></div>
+<div class="right"><a href="/admin/">Products admin</a><span id="who"></span><button class="btn alt" id="out" hidden>Log out</button></div></div></header>
+<main class="wrap">
+<section id="gate" class="box center"><h2>Admin login</h2><p>Log in with an approved Google account.</p><button class="btn" id="in">Log in with Google</button></section>
+<section id="panel" class="box" hidden><h2>Orders <small id="cnt"></small></h2><p id="msg" role="status"></p>
+<div class="tw"><table><thead><tr><th>Done</th><th>Customer</th><th>Total</th><th>Payment</th><th>Date</th></tr></thead><tbody id="list"></tbody></table></div></section>
+</main>
+<div id="mod"></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="/config.js"></script><script src="script.js"></script></body></html>
